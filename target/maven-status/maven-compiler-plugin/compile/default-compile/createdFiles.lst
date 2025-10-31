@@ -1,0 +1,5 @@
+com/example/reactiveproducts/controller/ProductController.class
+com/example/reactiveproducts/model/Product.class
+com/example/reactiveproducts/service/ProductService.class
+com/example/reactiveproducts/repository/ProductRepository.class
+com/example/reactiveproducts/ReactiveProductsApplication.class
